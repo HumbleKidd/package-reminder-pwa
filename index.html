@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Package Reminder</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#ff6b35">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>📦 Package Reminder</h1>
+      <p>Get notified even when the app is closed</p>
+    </header>
+
+    <section class="add-section">
+      <h2>Add Package Reminder</h2>
+      <input type="text" id="packageName" placeholder="Package name (e.g. HY300 Projector)">
+      <input type="text" id="tracking" placeholder="Tracking number (optional)">
+      <input type="datetime-local" id="reminderTime">
+      <button id="addBtn">Add Reminder</button>
+      <button id="testBtn">Test Notification Now</button>
+      <button id="enableBtn">Enable Notifications</button>
+      <p id="status"></p>
+    </section>
+
+    <section>
+      <h2>Your Reminders</h2>
+      <ul id="list"></ul>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
